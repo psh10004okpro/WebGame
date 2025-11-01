@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="description" content="펀치킹 - 샌드백을 때려 강해지는 클릭커 게임">
+    <title>펀치킹 - Punch King Clicker</title>
+
+    <!-- Phaser 3 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+
+    <!-- 스타일시트 -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div id="game-container">
+        <!-- Phaser가 여기에 캔버스를 생성합니다 -->
+    </div>
+
+    <div id="loading-screen">
+        <div class="loading-content">
+            <h1>펀치킹</h1>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            <p>로딩 중...</p>
+        </div>
+    </div>
+
+    <!-- 유틸리티 클래스들 -->
+    <script src="js/utils/NumberFormatter.js"></script>
+    <script src="js/utils/Formulas.js"></script>
+
+    <!-- 매니저 클래스들 -->
+    <script src="js/managers/SaveManager.js"></script>
+    <script src="js/managers/UpgradeManager.js"></script>
+    <script src="js/managers/SkillManager.js"></script>
+
+    <!-- Scene 클래스들 -->
+    <script src="js/scenes/BootScene.js"></script>
+    <script src="js/scenes/MenuScene.js"></script>
+    <script src="js/scenes/GameScene.js"></script>
+    <script src="js/scenes/UIScene.js"></script>
+    <script src="js/scenes/UpgradeScene.js"></script>
+
+    <!-- 메인 게임 초기화 -->
+    <script src="js/main.js"></script>
+</body>
+</html>
